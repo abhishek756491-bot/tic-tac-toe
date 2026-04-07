@@ -53,7 +53,7 @@ let enableBoxes=()=>{
 }
 
 let showWinner =(winner)=>{
-    smsGbtn.innerText=`congratulations Aashish,Winner is ${winner}`;
+    smsGbtn.innerText=`congratulations Saali Sanjana,Winner is ${winner}`;
     smsBtn.classList.remove("hide");
 }
 
